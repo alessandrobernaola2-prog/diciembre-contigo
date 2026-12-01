@@ -1,6 +1,6 @@
-# Diciembre Contigo · Para Ivone 💌
+# Diciembre Contigo · Para ti, mi amor 💌
 
-Calendario interactivo de cumpleaños y adviento (**1 al 24 de diciembre**), diseñado con estética de papelería artesanal en tonos crema, borgoña profundo y dorado antiguo.
+Calendario interactivo de cumpleaños y adviento (**1 al 24 de diciembre**), diseñado con estética romántica multicolor, animaciones fluidas y adaptación total para celular.
 
 ## Estructura del proyecto
 
@@ -23,7 +23,7 @@ diciembre-contigo/
 
 Abre **`data/letters.js`** y edita:
 1. **`window.ADVENT_CONFIG`**: Textos de portada, remitente y zona horaria (`America/Lima`).
-2. **`window.FRIEND_LETTERS`**: Todas las cartas escritas por los amigos de Ivone para el **1 de diciembre**.
+2. **`window.FRIEND_LETTERS`**: Todas las cartas escritas por sus amigos para el **1 de diciembre**.
 3. **`window.ADVENT_LETTERS`**: Tus 24 cartas del **1 al 24 de diciembre** (`dia`, `titulo`, `autor`, `mensaje`, `foto` opcional y `cancion` opcional de Spotify o YouTube).
 
 ## Modo Vista Previa Oculto (para probar antes de enviárselo)

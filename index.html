@@ -3,74 +3,141 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#4A121E" />
-  <meta name="description" content="Veinticuatro cartas para celebrar tu cumpleaños y acompañarte cada día de diciembre, Ivone." />
-  <title>Diciembre Contigo · Para Ivone</title>
+  <meta name="theme-color" content="#7A1838" />
+  <meta name="description" content="24 cartas para celebrar tu cumpleaños y acompañarte cada día de diciembre, mi amor." />
+  <title>Diciembre Contigo · Para ti, mi amor</title>
 
-  <!-- Favicon artesanal en SVG (sello borgoña y dorado) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235B1625' stroke='%23C8A45D' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23E5D1A7' stroke-width='1' stroke-dasharray='2 2'/%3E%3Ctext x='32' y='40' font-family='Georgia, serif' font-size='26' font-style='italic' fill='%23FAF6F0' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E" />
+  <!-- Favicon corazón en sello dorado y frambuesa -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23B82555'/%3E%3Cstop offset='100%25' stop-color='%236B1430'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)' stroke='%23F0C265' stroke-width='3'/%3E%3Cpath d='M32 45s-13-8.4-13-17.5C19 22.4 23 19 27.3 19c2.7 0 4.7 1.5 4.7 3.3 0-1.8 2-3.3 4.7-3.3C41 19 45 22.4 45 27.5 45 36.6 32 45 32 45z' fill='%23FFF5E4'/%3E%3C/svg%3E" />
 
-  <!-- Tipografías editoriales: Cormorant Garamond (títulos/display), Lora (lectura de cartas) y Plus Jakarta Sans (controles y fechas) -->
+  <!-- Tipografías: Cormorant Garamond, Lora y Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <!-- Lienzo ligero para confeti sutil de cumpleaños (Día 1) -->
+  <!-- Lienzo para confeti multicolor y corazones flotantes -->
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
-  <!-- Textura sutil de papel algodón vía filtro SVG -->
-  <div class="paper-grain" aria-hidden="true"></div>
+  <!-- Fondo ambiental colorido con destellos suaves en movimiento -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb ambient-orb--rose"></span>
+    <span class="ambient-orb ambient-orb--gold"></span>
+    <span class="ambient-orb ambient-orb--emerald"></span>
+    <span class="ambient-orb ambient-orb--lavender"></span>
+    <div id="floating-sparkles" class="floating-sparkles"></div>
+  </div>
 
-  <!-- Barra flotante de Vista Previa (SOLO visible con ?preview=true o ?date=YYYY-MM-DD) -->
+  <!-- Barra de Vista Previa Oculta (SOLO aparece con ?preview=true o ?date=...) -->
   <aside id="preview-banner" class="preview-banner" hidden aria-label="Controles de vista previa">
     <div class="preview-banner__inner">
       <div class="preview-banner__info">
         <span class="preview-dot"></span>
-        <span id="preview-status-text">Modo vista previa activo</span>
+        <span id="preview-status-text">Modo prueba activo</span>
       </div>
       <div class="preview-banner__actions">
-        <a href="?date=2026-12-01" class="preview-chip">Probar 1 Dic</a>
-        <a href="?date=2026-12-12" class="preview-chip">Probar 12 Dic</a>
-        <a href="?preview=true" class="preview-chip">Todo abierto</a>
-        <button type="button" id="reset-read-btn" class="preview-chip preview-chip--btn">Reiniciar leídas</button>
-        <a href="./" class="preview-chip preview-chip--exit">Salir</a>
+        <a href="?date=2026-12-01" class="preview-chip">🎂 Probar 1 Dic</a>
+        <a href="?date=2026-12-12" class="preview-chip">📅 Probar 12 Dic</a>
+        <a href="?preview=true" class="preview-chip">🔓 Abrir las 24</a>
+        <button type="button" id="reset-read-btn" class="preview-chip preview-chip--btn">🔄 Reiniciar leídas</button>
+        <a href="./" class="preview-chip preview-chip--exit">✕ Salir</a>
       </div>
     </div>
   </aside>
 
-  <!-- Encabezado Editorial -->
+  <!-- Portada Principal -->
   <header class="hero">
+    <!-- Emblema animado con corazón -->
     <div class="hero__ornament" aria-hidden="true">
       <div class="monogram-seal">
         <span class="monogram-seal__ring">
-          <span class="monogram-seal__letter" id="hero-monogram">I</span>
+          <span class="monogram-seal__letter" id="hero-monogram">♥</span>
         </span>
       </div>
     </div>
 
-    <p class="hero__eyebrow" id="hero-eyebrow">1 — 24 de diciembre · Edición especial de cumpleaños</p>
-    <h1 class="hero__title" id="hero-title">Veinticuatro sobres para celebrar tu vida, Ivone</h1>
+    <p class="hero__eyebrow" id="hero-eyebrow">1 al 24 de diciembre · Tu regalo de cumpleaños</p>
+    <h1 class="hero__title" id="hero-title">24 cartas para ti, mi amor</h1>
     <p class="hero__subtitle" id="hero-subtitle">
-      Hoy empieza tu mes favorito y una nueva vuelta al sol. Guardé veinticuatro cartas para acompañarte cada mañana desde tu cumpleaños hasta Nochebuena.
+      Preparé este calendario para celebrar tu cumpleaños y acompañarte cada día hasta Navidad. Cada medianoche se desbloquea un sobre nuevo pensado solo para ti.
     </p>
 
-    <!-- Cinta dinámica de estado / cuenta regresiva en vivo -->
-    <div class="hero__status-card" id="hero-status-card" aria-live="polite">
-      <div class="hero__status-label" id="hero-status-label">Próxima apertura · Hora de Lima</div>
-      <div class="hero__status-main" id="hero-status-main">Cargando reloj...</div>
-      <div class="hero__status-sub" id="hero-status-sub"></div>
+    <!-- Reloj Visual de Cuenta Regresiva / Celebración -->
+    <div class="countdown-box" id="hero-status-card" aria-live="polite">
+      <div class="countdown-box__label" id="hero-status-label">
+        ✨ Cuenta regresiva para tu cumpleaños ✨
+      </div>
+
+      <!-- Cajas visuales de números (Días / Horas / Min / Seg) -->
+      <div class="countdown-digits" id="countdown-digits">
+        <div class="digit-pill" id="digit-days-wrap">
+          <span class="digit-pill__num" id="digit-days">00</span>
+          <span class="digit-pill__txt">Días</span>
+        </div>
+        <div class="digit-pill">
+          <span class="digit-pill__num" id="digit-hours">00</span>
+          <span class="digit-pill__txt">Horas</span>
+        </div>
+        <div class="digit-pill">
+          <span class="digit-pill__num" id="digit-mins">00</span>
+          <span class="digit-pill__txt">Min</span>
+        </div>
+        <div class="digit-pill digit-pill--accent">
+          <span class="digit-pill__num" id="digit-secs">00</span>
+          <span class="digit-pill__txt">Seg</span>
+        </div>
+      </div>
+
+      <!-- Mensaje principal cuando ya es su cumpleaños o están todas abiertas -->
+      <div class="countdown-box__celebration" id="hero-celebration" hidden>
+        <p class="countdown-box__main" id="hero-status-main">¡Feliz cumpleaños, mi amor! 🎂</p>
+        <button type="button" id="hero-open-today-btn" class="btn-glow">
+          💌 Abrir tu carta de hoy
+        </button>
+      </div>
+
+      <p class="countdown-box__sub" id="hero-status-sub">
+        Se abre automáticamente a las 00:00 (hora de Lima)
+      </p>
+    </div>
+
+    <!-- Guía súper clara de 3 pasos (ideal para entenderlo al instante en celular) -->
+    <div class="how-it-works" aria-label="Cómo funciona tu calendario">
+      <div class="step-pill step-pill--berry">
+        <span class="step-pill__icon" aria-hidden="true">🎂</span>
+        <div class="step-pill__text">
+          <strong>1 Dic · Tu Cumple</strong>
+          <span>Mi carta + cartas de amigos</span>
+        </div>
+      </div>
+      <div class="step-pill step-pill--gold">
+        <span class="step-pill__icon" aria-hidden="true">🕛</span>
+        <div class="step-pill__text">
+          <strong>1 por día a las 00:00</strong>
+          <span>Del 2 al 24 de diciembre</span>
+        </div>
+      </div>
+      <div class="step-pill step-pill--emerald">
+        <span class="step-pill__icon" aria-hidden="true">💖</span>
+        <div class="step-pill__text">
+          <strong>Toca un sobre</strong>
+          <span>Y vuelve a leerlas cuando quieras</span>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Contenido Principal -->
   <main class="container">
-    <!-- Barra de progreso y filtros sutiles -->
-    <section class="toolbar" aria-label="Progreso de lectura y filtros">
+    <!-- Barra de progreso + Filtros claros con iconos -->
+    <section class="toolbar" aria-label="Tu progreso y filtros">
       <div class="toolbar__progress">
-        <span class="toolbar__count" id="progress-text">0 de 24 cartas leídas</span>
+        <div class="toolbar__progress-header">
+          <span class="toolbar__count" id="progress-text">Has leído 0 de 24 cartas</span>
+          <span class="toolbar__pct" id="progress-pct">0%</span>
+        </div>
         <div class="progress-track" aria-hidden="true">
           <div class="progress-fill" id="progress-fill"></div>
         </div>
@@ -78,88 +145,90 @@
 
       <div class="toolbar__filters" role="tablist" aria-label="Filtrar sobres">
         <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
-          Todos
+          ✨ Todos <span class="filter-count" id="count-all">24</span>
         </button>
         <button type="button" class="filter-btn" data-filter="available" role="tab" aria-selected="false">
-          Disponibles
+          🔓 Abiertos <span class="filter-count" id="count-available">0</span>
         </button>
         <button type="button" class="filter-btn" data-filter="read" role="tab" aria-selected="false">
-          Leídas
+          💖 Leídas <span class="filter-count" id="count-read">0</span>
         </button>
       </div>
     </section>
 
-    <!-- Cuadrícula del Calendario (Día 1 protagonista + Días 2 al 24) -->
-    <section id="calendar-grid" class="calendar-grid" aria-label="Sobres de diciembre"></section>
+    <!-- Cuadrícula de Sobres (Día 1 gigante + Días 2 al 24 coloridos) -->
+    <section id="calendar-grid" class="calendar-grid" aria-label="Tus 24 sobres de diciembre"></section>
 
-    <!-- Estado vacío si filtra por "Leídas" cuando aún no abrió ninguna -->
+    <!-- Mensaje cuando un filtro aún no tiene cartas -->
     <div id="empty-filter-state" class="empty-state" hidden>
-      <p class="empty-state__title" id="empty-state-title">Aún no hay sobres en esta vista</p>
-      <p class="empty-state__sub" id="empty-state-sub">Vuelve a ver todos los sobres del calendario.</p>
-      <button type="button" id="show-all-btn" class="btn-secondary">Ver todos los sobres</button>
+      <div class="empty-state__emoji" aria-hidden="true">💌</div>
+      <p class="empty-state__title" id="empty-state-title">Todavía no hay cartas aquí, amor</p>
+      <p class="empty-state__sub" id="empty-state-sub">Vuelve a ver todos tus sobres del calendario.</p>
+      <button type="button" id="show-all-btn" class="btn-primary">Ver los 24 sobres</button>
     </div>
   </main>
 
   <!-- Pie de página -->
   <footer class="footer">
     <div class="footer__divider" aria-hidden="true">
-      <span>✦</span>
+      <span>♥</span>
     </div>
     <p class="footer__dedication">
-      Hecho a medida con todo mi cariño para <strong id="footer-recipient">Ivone</strong> · Diciembre <span id="footer-year">2026</span>
+      Hecho con todo mi corazón para ti, <strong id="footer-recipient">mi amor</strong> · Diciembre <span id="footer-year">2026</span>
     </p>
     <p class="footer__timezone">
-      Sincronizado a medianoche en horario de <span id="footer-tz">Lima (UTC-5)</span>
+      Reloj sincronizado con <span id="footer-tz">hora de Lima (UTC-5)</span>
     </p>
   </footer>
 
-  <!-- Aviso cariñoso cuando hace clic en una casilla bloqueada -->
+  <!-- Aviso cariñoso cuando toca un sobre bloqueado -->
   <div id="locked-toast" class="locked-toast" role="status" aria-live="polite" hidden>
     <div class="locked-toast__card">
       <button type="button" class="locked-toast__close" id="locked-toast-close" aria-label="Cerrar aviso">✕</button>
-      <div class="locked-toast__seal" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
-          <rect x="5" y="11" width="14" height="10" rx="2" />
-          <path d="M8 11V7a4 4 0 0 1 8 0v4" />
-        </svg>
-      </div>
+      <div class="locked-toast__seal" aria-hidden="true">🔒</div>
       <p class="locked-toast__day" id="locked-toast-day">Sobre del 5 de diciembre</p>
       <p class="locked-toast__message" id="locked-toast-message"></p>
       <div class="locked-toast__timer">
-        <span>Se desbloquea en</span>
+        <span>Faltan:</span>
         <strong id="locked-toast-countdown">--:--:--</strong>
       </div>
     </div>
   </div>
 
-  <!-- Modal de Apertura de Sobre y Lectura de Carta -->
+  <!-- Modal / Hoja Deslizante Móvil para Abrir Sobre y Leer Carta -->
   <div id="letter-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-letter-title" hidden>
     <div class="modal__backdrop" id="modal-backdrop"></div>
 
     <div class="modal__container" id="modal-scroll-container">
-      <!-- Animación breve de apertura de sobre artesanal -->
-      <div id="envelope-stage" class="envelope-stage" aria-hidden="true">
+      <!-- Animación 3D de Apertura de Sobre -->
+      <div id="envelope-stage" class="envelope-stage" aria-hidden="true" hidden>
         <div class="envelope-anim">
+          <div class="envelope-anim__sparkles">✨ 💖 ✨</div>
           <div class="envelope-anim__back"></div>
           <div class="envelope-anim__letter-preview">
-            <span id="envelope-anim-label">1 de diciembre</span>
+            <span class="envelope-anim__small">Para ti, amor</span>
+            <strong id="envelope-anim-label">1 de diciembre</strong>
           </div>
           <div class="envelope-anim__front"></div>
           <div class="envelope-anim__flap"></div>
           <div class="envelope-anim__seal">
-            <span id="envelope-anim-num">1</span>
+            <span id="envelope-anim-num">♥</span>
           </div>
         </div>
+        <p class="envelope-stage__hint">Abriendo tu sobre...</p>
       </div>
 
-      <!-- Hoja de Papelería Fina -->
+      <!-- Hoja de Lectura (Optimizada tipo App Móvil en celular) -->
       <article id="letter-sheet" class="letter-sheet">
-        <!-- Barra superior fija/cómoda en móvil -->
+        <!-- Indicador táctil superior para móvil -->
+        <div class="mobile-sheet-pill" aria-hidden="true"></div>
+
+        <!-- Barra superior fija -->
         <div class="letter-sheet__topbar">
           <span class="letter-sheet__date-badge" id="modal-date-badge">1 de diciembre</span>
           <div class="letter-sheet__top-actions">
-            <button type="button" id="replay-confetti-btn" class="icon-pill" hidden title="Celebrar con confeti">
-              ✨ Celebrar
+            <button type="button" id="replay-confetti-btn" class="icon-pill" hidden>
+              🎉 Lanzar confeti
             </button>
             <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Cerrar carta">
               <span>Cerrar</span>
@@ -168,53 +237,53 @@
           </div>
         </div>
 
-        <!-- Pestañas exclusivas para el Día 1 (Carta Principal + Cartas de Amigos) -->
-        <nav id="day1-tabs" class="day1-tabs" aria-label="Secciones de cumpleaños" hidden>
+        <!-- Selector muy visible del Día 1: Mi Carta vs Cartas de tus Amigos -->
+        <nav id="day1-tabs" class="day1-tabs" aria-label="Secciones de tu cumpleaños" hidden>
           <button type="button" class="day1-tab is-active" data-day1-view="main" id="tab-main-letter">
             <span class="day1-tab__icon" aria-hidden="true">💌</span>
             <span>Mi carta para ti</span>
           </button>
           <button type="button" class="day1-tab" data-day1-view="friends" id="tab-friends-letters">
             <span class="day1-tab__icon" aria-hidden="true">🎂</span>
-            <span>Cartas de tus amigos <em id="friends-count-badge" class="day1-tab__badge">0</em></span>
+            <span>De tus amigos <em id="friends-count-badge" class="day1-tab__badge">3</em></span>
           </button>
         </nav>
 
-        <!-- VISTA A: Carta Principal del Día (1 al 24) -->
+        <!-- VISTA A: Tu Carta del Día -->
         <div id="main-letter-view" class="letter-paper-frame">
           <header class="letter-header">
-            <p class="letter-header__kicker" id="modal-kicker">Sobre N.º 01 · Edición de cumpleaños</p>
+            <p class="letter-header__kicker" id="modal-kicker">Sobre N.º 01 · Para ti, mi amor</p>
             <h2 class="letter-header__title" id="modal-letter-title">Título de la carta</h2>
             <div class="letter-header__ornament" aria-hidden="true">
               <span></span>
-              <i>✦</i>
+              <i>♥</i>
               <span></span>
             </div>
           </header>
 
-          <!-- Foto opcional estilo editorial / Polaroid -->
+          <!-- Fotografía opcional -->
           <figure id="modal-photo-wrap" class="letter-photo" hidden>
             <div class="letter-photo__frame">
-              <img id="modal-photo-img" src="" alt="Fotografía especial" loading="lazy" />
+              <img id="modal-photo-img" src="" alt="Recuerdo juntos" loading="lazy" />
             </div>
             <figcaption id="modal-photo-caption" class="letter-photo__caption"></figcaption>
           </figure>
 
-          <!-- Cuerpo de la carta -->
+          <!-- Texto de la carta -->
           <div id="modal-letter-body" class="letter-body"></div>
 
-          <!-- Canción dedicada opcional (Spotify / YouTube) -->
+          <!-- Canción dedicada opcional -->
           <aside id="modal-song-wrap" class="letter-song" hidden aria-label="Canción dedicada">
             <div id="modal-spotify-embed" class="letter-song__embed" hidden></div>
             <a id="modal-song-link" href="#" target="_blank" rel="noopener noreferrer" class="letter-song__card">
               <div class="letter-song__disc" aria-hidden="true">
-                <span>♪</span>
+                <span>♫</span>
               </div>
               <div class="letter-song__meta">
-                <span class="letter-song__eyebrow" id="modal-song-provider">Canción dedicada</span>
+                <span class="letter-song__eyebrow" id="modal-song-provider">Canción para ti</span>
                 <strong class="letter-song__title" id="modal-song-title">Escuchar canción especial</strong>
               </div>
-              <span class="letter-song__arrow" aria-hidden="true">↗</span>
+              <span class="letter-song__arrow" aria-hidden="true">Abrir ↗</span>
             </a>
           </aside>
 
@@ -224,57 +293,57 @@
             <p class="letter-signature__author" id="modal-letter-author">Con todo mi amor</p>
           </footer>
 
-          <!-- Invitación al pie del Día 1 para pasar a las cartas de sus amigos -->
+          <!-- Tarjeta sorpresa al final del Día 1 para ir a las cartas de amigos -->
           <div id="day1-friends-cta" class="friends-bridge" hidden>
             <div class="friends-bridge__content">
-              <p class="friends-bridge__eyebrow">Sorpresa especial de cumpleaños</p>
-              <h3 class="friends-bridge__title">Tus amigos también quisieron abrazarte hoy</h3>
+              <span class="friends-bridge__badge">🎁 ¡Hay más sorpresas aquí adentro!</span>
+              <h3 class="friends-bridge__title">Tus amigos también te escribieron por tu cumpleaños</h3>
               <p class="friends-bridge__desc">
-                Reuní sobres escritos por personas que te quieren muchísimo para celebrar este 1 de diciembre contigo.
+                Reuní mensajes de personas que te quieren muchísimo para sorprenderte hoy. ¡Toca abajo para abrir sus sobres!
               </p>
-              <button type="button" id="go-to-friends-btn" class="btn-primary">
-                Abrir los sobres de tus amigos →
+              <button type="button" id="go-to-friends-btn" class="btn-glow">
+                🎂 Ver cartas de tus amigos →
               </button>
             </div>
           </div>
         </div>
 
-        <!-- VISTA B: Sección Especial de Cartas de Amigos (Día 1) -->
+        <!-- VISTA B: Cartas de Amigos (Día 1) -->
         <div id="friends-letters-view" class="friends-section" hidden>
           <header class="friends-section__header">
-            <p class="letter-header__kicker">1 de diciembre · Mensajes para Ivone</p>
-            <h2 class="friends-section__title">Palabras de quienes celebran tu vida</h2>
+            <p class="letter-header__kicker">🎉 Sorpresa de cumpleaños</p>
+            <h2 class="friends-section__title">Cartas de tus amigos para ti</h2>
             <p class="friends-section__subtitle">
-              Toca cada sobre para leer lo que tus amigos escribieron especialmente para tu cumpleaños.
+              Toca cada sobre de color para leer lo que te escribieron hoy.
             </p>
           </header>
 
-          <!-- Galería de sobres individuales de amigos -->
+          <!-- Lista de sobres coloridos de amigos -->
           <div id="friends-envelopes-grid" class="friends-grid" role="list"></div>
 
-          <!-- Lector de la carta del amigo seleccionado -->
+          <!-- Lector individual de carta de amigo -->
           <div id="friend-reader" class="friend-reader" hidden>
             <div class="friend-reader__nav-top">
-              <button type="button" id="back-to-friends-grid" class="text-link-btn">
-                ← Ver todos los sobres de amigos
+              <button type="button" id="back-to-friends-grid" class="back-pill-btn">
+                ← Volver a los sobres
               </button>
-              <span id="friend-reader-counter" class="friend-reader__counter">1 / 3</span>
+              <span id="friend-reader-counter" class="friend-reader__counter">1 de 3</span>
             </div>
 
             <div class="letter-paper-frame letter-paper-frame--friend">
               <header class="letter-header">
-                <p class="letter-header__kicker" id="friend-letter-relation">Amistad especial</p>
+                <p class="letter-header__kicker" id="friend-letter-relation">De tus amigos</p>
                 <h3 class="letter-header__title" id="friend-letter-title">Título</h3>
                 <div class="letter-header__ornament" aria-hidden="true">
                   <span></span>
-                  <i>✧</i>
+                  <i>✦</i>
                   <span></span>
                 </div>
               </header>
 
               <figure id="friend-photo-wrap" class="letter-photo" hidden>
                 <div class="letter-photo__frame">
-                  <img id="friend-photo-img" src="" alt="Recuerdo compartido" loading="lazy" />
+                  <img id="friend-photo-img" src="" alt="Foto con amigos" loading="lazy" />
                 </div>
                 <figcaption id="friend-photo-caption" class="letter-photo__caption"></figcaption>
               </figure>
@@ -283,12 +352,12 @@
 
               <aside id="friend-song-wrap" class="letter-song" hidden>
                 <a id="friend-song-link" href="#" target="_blank" rel="noopener noreferrer" class="letter-song__card">
-                  <div class="letter-song__disc" aria-hidden="true"><span>♪</span></div>
+                  <div class="letter-song__disc" aria-hidden="true"><span>♫</span></div>
                   <div class="letter-song__meta">
-                    <span class="letter-song__eyebrow">Canción recomendada</span>
+                    <span class="letter-song__eyebrow">Canción dedicada</span>
                     <strong class="letter-song__title" id="friend-song-title">Escuchar canción</strong>
                   </div>
-                  <span class="letter-song__arrow" aria-hidden="true">↗</span>
+                  <span class="letter-song__arrow" aria-hidden="true">Abrir ↗</span>
                 </a>
               </aside>
 
@@ -298,31 +367,31 @@
               </footer>
             </div>
 
-            <!-- Controles Anterior / Siguiente carta de amigo -->
+            <!-- Botones grandes Anterior / Siguiente amigo -->
             <div class="friend-reader__pagination">
-              <button type="button" id="prev-friend-btn" class="btn-secondary">← Sobre anterior</button>
-              <button type="button" id="next-friend-btn" class="btn-secondary">Siguiente sobre →</button>
+              <button type="button" id="prev-friend-btn" class="btn-secondary">← Anterior</button>
+              <button type="button" id="next-friend-btn" class="btn-secondary">Siguiente →</button>
             </div>
           </div>
         </div>
 
-        <!-- Navegación inferior entre días desbloqueados -->
+        <!-- Barra inferior fija en móvil para cambiar de día o volver fácil con el pulgar -->
         <div class="letter-sheet__bottom-nav">
           <button type="button" id="prev-day-btn" class="nav-day-btn" hidden>
-            ← Día anterior
+            ← Anterior
           </button>
           <button type="button" id="bottom-close-btn" class="nav-day-btn nav-day-btn--center">
-            Volver al calendario
+            📅 Ver calendario
           </button>
           <button type="button" id="next-day-btn" class="nav-day-btn" hidden>
-            Siguiente día →
+            Siguiente →
           </button>
         </div>
       </article>
     </div>
   </div>
 
-  <!-- Datos editables primero, luego la lógica de la aplicación -->
+  <!-- Datos editables primero, luego la lógica -->
   <script src="data/letters.js"></script>
   <script src="js/app.js"></script>
 </body>
