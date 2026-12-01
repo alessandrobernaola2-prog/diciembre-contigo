@@ -1,0 +1,1788 @@
+/* ==========================================================================
+   DICIEMBRE CONTIGO — ESTILOS EDITORIALES (PAPELERÍA FINA & BORGOÑA PROFUNDO)
+   Mobile-first · 100% responsivo · Cuidado artesanal
+   ========================================================================== */
+
+:root {
+  /* Paleta: Crema/Marfil artesanal, Borgoña profundo y Dorado antiguo */
+  --bg-cream: #faf6f0;
+  --bg-parchment: #f2ebe0;
+  --bg-sheet: #fffdf9;
+  --bg-envelope-read: #f6f0e6;
+  --bg-envelope-locked: #efe7da;
+
+  --burgundy-950: #2b0911;
+  --burgundy-900: #420e1b;
+  --burgundy-800: #5c1626;
+  --burgundy-700: #782034;
+  --burgundy-600: #912c43;
+  --burgundy-tint: rgba(92, 22, 38, 0.06);
+  --burgundy-border: rgba(92, 22, 38, 0.16);
+
+  --gold-700: #99732c;
+  --gold-600: #b68e42;
+  --gold-500: #cda85f;
+  --gold-300: #e4cfa1;
+  --gold-200: #f1e5c8;
+  --gold-glow: rgba(205, 168, 95, 0.28);
+
+  --ink-900: #25191b;
+  --ink-700: #49383b;
+  --ink-500: #725d61;
+  --ink-400: #948084;
+
+  /* Tipografías */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Sombras y bordes */
+  --shadow-card: 0 8px 24px -8px rgba(43, 9, 17, 0.09), 0 2px 6px rgba(43, 9, 17, 0.04);
+  --shadow-card-hover: 0 16px 34px -10px rgba(66, 14, 27, 0.16), 0 4px 10px rgba(66, 14, 27, 0.06);
+  --shadow-sheet: 0 28px 70px -12px rgba(25, 5, 10, 0.45);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-cream);
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(205, 168, 95, 0.13) 0%, transparent 55%),
+    radial-gradient(circle at 90% 20%, rgba(92, 22, 38, 0.05) 0%, transparent 45%),
+    linear-gradient(180deg, #fcf9f4 0%, #f7f1e7 100%);
+  color: var(--ink-900);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Textura sutil de fibra de papel */
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.32;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+}
+
+/* Lienzo confeti */
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1200;
+}
+
+/* ==========================================================================
+   BARRA DE MODO VISTA PREVIA OCULTO
+   ========================================================================== */
+.preview-banner {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: var(--burgundy-950);
+  color: var(--bg-cream);
+  border-bottom: 1px solid rgba(205, 168, 95, 0.35);
+  padding: 0.55rem 1rem;
+  font-size: 0.78rem;
+}
+
+.preview-banner__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.preview-banner__info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.preview-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-500);
+  box-shadow: 0 0 8px var(--gold-500);
+}
+
+.preview-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.preview-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(228, 207, 161, 0.32);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--bg-cream);
+  text-decoration: none;
+  font-family: var(--font-sans);
+  font-size: 0.73rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.preview-chip:hover {
+  background: rgba(205, 168, 95, 0.24);
+  border-color: var(--gold-300);
+}
+
+.preview-chip--exit {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* ==========================================================================
+   HERO EDITORIAL
+   ========================================================================== */
+.hero {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2.75rem 1.25rem 1.75rem;
+  text-align: center;
+}
+
+.hero__ornament {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.15rem;
+}
+
+.monogram-seal {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, var(--burgundy-700), var(--burgundy-900));
+  box-shadow:
+    0 6px 18px rgba(66, 14, 27, 0.28),
+    inset 0 1px 2px rgba(255, 255, 255, 0.22);
+  display: grid;
+  place-items: center;
+  padding: 5px;
+}
+
+.monogram-seal__ring {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid rgba(228, 207, 161, 0.7);
+  display: grid;
+  place-items: center;
+}
+
+.monogram-seal__letter {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--gold-200);
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.hero__eyebrow {
+  margin: 0 0 0.65rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--burgundy-800);
+  font-weight: 600;
+}
+
+.hero__title {
+  margin: 0 auto 0.9rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.05rem, 6.2vw, 3.35rem);
+  line-height: 1.08;
+  color: var(--burgundy-950);
+  letter-spacing: -0.01em;
+}
+
+.hero__subtitle {
+  margin: 0 auto 1.65rem;
+  max-width: 580px;
+  font-family: var(--font-body);
+  font-size: clamp(0.96rem, 2.5vw, 1.08rem);
+  line-height: 1.7;
+  color: var(--ink-700);
+}
+
+/* Tarjeta de estado / cuenta regresiva en el hero */
+.hero__status-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.95rem 1.45rem;
+  background: var(--bg-sheet);
+  border: 1px solid var(--gold-300);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  min-width: min(100%, 340px);
+  position: relative;
+}
+
+.hero__status-card::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(205, 168, 95, 0.25);
+  border-radius: calc(var(--radius-md) - 3px);
+  pointer-events: none;
+}
+
+.hero__status-card.is-birthday {
+  background: linear-gradient(135deg, #fffdf9 0%, #fbf3e4 100%);
+  border-color: var(--gold-500);
+  box-shadow: 0 10px 28px -6px var(--gold-glow);
+}
+
+.hero__status-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--gold-700);
+  font-weight: 600;
+}
+
+.hero__status-main {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 4vw, 1.65rem);
+  font-weight: 600;
+  color: var(--burgundy-900);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero__status-sub {
+  font-size: 0.8rem;
+  color: var(--ink-500);
+}
+
+/* ==========================================================================
+   CONTENEDOR Y BARRA DE PROGRESO / FILTROS
+   ========================================================================== */
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem 3.5rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.35rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 253, 249, 0.72);
+  border: 1px solid rgba(205, 168, 95, 0.32);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(6px);
+}
+
+.toolbar__progress {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.toolbar__count {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink-700);
+}
+
+.progress-track {
+  width: 100%;
+  height: 5px;
+  background: rgba(92, 22, 38, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--burgundy-800), var(--gold-600));
+  border-radius: 999px;
+  transition: width 0.5s var(--ease-out);
+}
+
+.toolbar__filters {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+}
+
+.filter-btn {
+  flex: 1;
+  min-height: 38px;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-500);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  color: var(--burgundy-800);
+  background: var(--burgundy-tint);
+}
+
+.filter-btn.is-active {
+  background: var(--burgundy-800);
+  color: var(--bg-cream);
+  border-color: var(--burgundy-800);
+  box-shadow: 0 3px 10px rgba(92, 22, 38, 0.22);
+}
+
+/* ==========================================================================
+   CUADRÍCULA DE SOBRES (CALENDARIO DE ADVIENTO)
+   ========================================================================== */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+/* Tarjeta base tipo sobre artesanal */
+.day-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 176px;
+  padding: 1rem 0.95rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-sheet);
+  border: 1px solid rgba(205, 168, 95, 0.42);
+  box-shadow: var(--shadow-card);
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    transform 0.28s var(--ease-out),
+    box-shadow 0.28s var(--ease-out),
+    border-color 0.28s ease;
+  -webkit-tap-highlight-color: transparent;
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Solapa sutil de sobre dibujada en la parte superior */
+.day-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 58px;
+  background: linear-gradient(180deg, rgba(228, 207, 161, 0.18) 0%, rgba(228, 207, 161, 0) 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
+}
+
+/* Marco fino interior estilo papelería */
+.day-card::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(205, 168, 95, 0.2);
+  border-radius: calc(var(--radius-md) - 4px);
+  pointer-events: none;
+}
+
+.day-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.day-card:active {
+  transform: translateY(-1px) scale(0.992);
+}
+
+.day-card:focus-visible {
+  outline: 2px solid var(--burgundy-700);
+  outline-offset: 3px;
+}
+
+/* --- ESTADO 1: DISPONIBLE HOY (DESTACADO SUTIL Y CÁLIDO) --- */
+.day-card--today {
+  background: linear-gradient(165deg, #fffefb 0%, #fbf2e3 100%);
+  border-color: var(--gold-500);
+  box-shadow:
+    0 12px 30px -8px rgba(182, 142, 66, 0.28),
+    0 0 0 1px rgba(205, 168, 95, 0.35);
+  animation: gentlePulse 3.4s ease-in-out infinite;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    box-shadow: 0 12px 30px -8px rgba(182, 142, 66, 0.24), 0 0 0 1px rgba(205, 168, 95, 0.3);
+  }
+  50% {
+    box-shadow: 0 14px 34px -6px rgba(92, 22, 38, 0.22), 0 0 0 2px rgba(205, 168, 95, 0.55);
+  }
+}
+
+/* --- ESTADO 2: DISPONIBLE SIN LEER (DÍAS PASADOS) --- */
+.day-card--available {
+  background: var(--bg-sheet);
+  border-color: rgba(182, 142, 66, 0.65);
+}
+
+/* --- ESTADO 3: LEÍDA --- */
+.day-card--read {
+  background: var(--bg-envelope-read);
+  border-color: rgba(148, 128, 132, 0.28);
+  box-shadow: 0 3px 10px rgba(43, 9, 17, 0.04);
+}
+
+/* --- ESTADO 4: BLOQUEADA --- */
+.day-card--locked {
+  background: var(--bg-envelope-locked);
+  border-color: rgba(148, 128, 132, 0.24);
+  box-shadow: none;
+}
+
+.day-card--locked:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(43, 9, 17, 0.07);
+}
+
+.day-card.is-shaking {
+  animation: cardShake 0.42s ease;
+}
+
+@keyframes cardShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-2px); }
+}
+
+/* ==========================================================================
+   TARJETA PROTAGONISTA DÍA 1 (CUMPLEAÑOS DE IVONE)
+   ========================================================================== */
+.day-card--birthday {
+  grid-column: 1 / -1;
+  min-height: 220px;
+  padding: 1.4rem 1.3rem 1.25rem;
+  background: linear-gradient(135deg, var(--burgundy-900) 0%, var(--burgundy-800) 58%, #6d1c30 100%);
+  color: var(--bg-cream);
+  border: 1px solid var(--gold-500);
+  box-shadow: 0 18px 40px -12px rgba(66, 14, 27, 0.42);
+}
+
+.day-card--birthday::before {
+  height: 90px;
+  background: linear-gradient(180deg, rgba(228, 207, 161, 0.14) 0%, rgba(228, 207, 161, 0) 100%);
+}
+
+.day-card--birthday::after {
+  inset: 7px;
+  border-color: rgba(228, 207, 161, 0.36);
+}
+
+.day-card--birthday.day-card--locked {
+  background: linear-gradient(135deg, #431420 0%, #561b29 100%);
+}
+
+.day-card--birthday.day-card--today {
+  animation: birthdayGlow 3.2s ease-in-out infinite;
+}
+
+@keyframes birthdayGlow {
+  0%, 100% {
+    box-shadow: 0 18px 42px -10px rgba(66, 14, 27, 0.45), 0 0 0 1px rgba(228, 207, 161, 0.5);
+  }
+  50% {
+    box-shadow: 0 22px 48px -8px rgba(182, 142, 66, 0.45), 0 0 0 2px var(--gold-300);
+  }
+}
+
+.birthday-layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+}
+
+.birthday-layout__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.birthday-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.26rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(228, 207, 161, 0.16);
+  border: 1px solid rgba(228, 207, 161, 0.45);
+  color: var(--gold-200);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.birthday-title {
+  margin: 0.35rem 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 4.5vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #fffdf9;
+}
+
+.birthday-desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: rgba(250, 246, 240, 0.86);
+  max-width: 580px;
+}
+
+.birthday-layout__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(228, 207, 161, 0.22);
+}
+
+.birthday-Includes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  color: var(--gold-200);
+}
+
+.birthday-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.birthday-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--burgundy-950);
+  background: linear-gradient(135deg, var(--gold-200), var(--gold-500));
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+.day-card--birthday.day-card--locked .birthday-cta {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--gold-200);
+  border: 1px solid rgba(228, 207, 161, 0.35);
+  box-shadow: none;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Elementos internos de las casillas regulares (Días 2 al 24) */
+.day-card__top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.day-card__number-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.day-card__month {
+  font-size: 0.63rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--ink-400);
+  font-weight: 600;
+}
+
+.day-card__number {
+  font-family: var(--font-display);
+  font-size: 2.05rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--burgundy-900);
+}
+
+.day-card--locked .day-card__number {
+  color: var(--ink-500);
+}
+
+/* Sello de lacre / icono de estado */
+.wax-seal {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.day-card:hover .wax-seal {
+  transform: scale(1.06);
+}
+
+.wax-seal--available {
+  background: radial-gradient(circle at 30% 30%, var(--burgundy-700), var(--burgundy-900));
+  color: var(--gold-200);
+  border: 1px solid var(--gold-500);
+  box-shadow: 0 4px 10px rgba(92, 22, 38, 0.26);
+}
+
+.wax-seal--gold {
+  width: 48px;
+  height: 48px;
+  background: radial-gradient(circle at 30% 30%, #e5c883, var(--gold-600));
+  color: var(--burgundy-950);
+  border: 1px solid #fff3d4;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.wax-seal--read {
+  background: rgba(92, 22, 38, 0.08);
+  color: var(--burgundy-800);
+  border: 1px dashed rgba(92, 22, 38, 0.3);
+}
+
+.wax-seal--locked {
+  background: rgba(114, 93, 97, 0.12);
+  color: var(--ink-500);
+  border: 1px solid rgba(114, 93, 97, 0.2);
+}
+
+.day-card__middle {
+  position: relative;
+  z-index: 2;
+  margin: 0.55rem 0;
+}
+
+.day-card__teaser {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink-900);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.day-card--locked .day-card__teaser {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.84rem;
+  color: var(--ink-500);
+}
+
+.day-card__bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(92, 22, 38, 0.08);
+  font-size: 0.72rem;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.status-pill--today {
+  color: var(--burgundy-800);
+}
+
+.status-pill--today::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--burgundy-700);
+}
+
+.status-pill--available {
+  color: var(--gold-700);
+}
+
+.status-pill--read {
+  color: var(--ink-500);
+}
+
+.status-pill--locked {
+  color: var(--ink-500);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   ESTADO VACÍO Y FOOTER
+   ========================================================================== */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--bg-sheet);
+  border: 1px dashed var(--gold-300);
+  border-radius: var(--radius-md);
+}
+
+.empty-state__title {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--burgundy-900);
+}
+
+.empty-state__sub {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+  color: var(--ink-500);
+}
+
+.footer {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 1.5rem 1.25rem 3rem;
+  color: var(--ink-500);
+}
+
+.footer__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  max-width: 260px;
+  margin: 0 auto 1rem;
+  color: var(--gold-600);
+  font-size: 0.85rem;
+}
+
+.footer__divider::before,
+.footer__divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-300), transparent);
+}
+
+.footer__dedication {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  color: var(--ink-700);
+}
+
+.footer__timezone {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--ink-400);
+}
+
+/* ==========================================================================
+   AVISO CARIÑOSO DE CASILLA BLOQUEADA (TOAST)
+   ========================================================================== */
+.locked-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  transform: translateX(-50%);
+  width: min(92vw, 410px);
+  z-index: 1050;
+  animation: toastSlideUp 0.32s var(--ease-out);
+}
+
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.locked-toast__card {
+  position: relative;
+  background: var(--burgundy-950);
+  color: var(--bg-cream);
+  border: 1px solid var(--gold-500);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.2rem 1.05rem;
+  box-shadow: 0 20px 45px rgba(20, 4, 8, 0.45);
+  text-align: center;
+}
+
+.locked-toast__close {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.65rem;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: rgba(250, 246, 240, 0.65);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.locked-toast__seal {
+  width: 38px;
+  height: 38px;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  background: rgba(205, 168, 95, 0.16);
+  border: 1px solid rgba(228, 207, 161, 0.45);
+  color: var(--gold-200);
+  display: grid;
+  place-items: center;
+}
+
+.locked-toast__day {
+  margin: 0 0 0.3rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  font-weight: 600;
+}
+
+.locked-toast__message {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #fffdf9;
+}
+
+.locked-toast__timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.78rem;
+  color: var(--gold-200);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   MODAL DE APERTURA DE SOBRE Y LECTURA DE CARTA
+   ========================================================================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.modal[hidden] {
+  display: none !important;
+}
+
+.modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(32, 7, 13, 0.72);
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal__container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100dvh;
+  overflow-y: auto;
+  padding: 1rem 0.75rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* --- ESCENA BREVE DE APERTURA DE SOBRE --- */
+.envelope-stage {
+  margin: auto;
+  padding: 2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.envelope-stage[hidden] {
+  display: none !important;
+}
+
+.envelope-anim {
+  position: relative;
+  width: 260px;
+  height: 175px;
+  perspective: 900px;
+}
+
+.envelope-anim__back {
+  position: absolute;
+  inset: 0;
+  background: var(--burgundy-900);
+  border-radius: 10px;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.45);
+}
+
+.envelope-anim__letter-preview {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 16px;
+  bottom: 14px;
+  background: var(--bg-sheet);
+  border: 1px solid var(--gold-300);
+  border-radius: 6px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 1.2rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--burgundy-900);
+  transform: translateY(0);
+  transition: transform 0.55s 0.25s var(--ease-out);
+}
+
+.envelope-anim__front {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background:
+    linear-gradient(33deg, var(--burgundy-800) 50%, transparent 50.5%),
+    linear-gradient(-33deg, #691b2d 50%, transparent 50.5%);
+  border: 1px solid rgba(228, 207, 161, 0.35);
+}
+
+.envelope-anim__flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 102px;
+  background: var(--burgundy-700);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  transition: transform 0.45s var(--ease-out);
+  z-index: 3;
+}
+
+.envelope-anim__seal {
+  position: absolute;
+  left: 50%;
+  top: 86px;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #e5c883, var(--gold-600));
+  border: 1px solid #fff3d4;
+  color: var(--burgundy-950);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: grid;
+  place-items: center;
+  z-index: 4;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.envelope-anim.is-opening .envelope-anim__seal {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.75);
+}
+
+.envelope-anim.is-opening .envelope-anim__flap {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+.envelope-anim.is-opening .envelope-anim__letter-preview {
+  transform: translateY(-58px);
+  z-index: 2;
+}
+
+/* --- HOJA DE LECTURA DE CARTA --- */
+.letter-sheet {
+  width: min(100%, 700px);
+  margin: auto 0;
+  background: var(--bg-sheet);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gold-300);
+  box-shadow: var(--shadow-sheet);
+  overflow: hidden;
+  animation: sheetReveal 0.42s var(--ease-out);
+}
+
+.letter-sheet[hidden] {
+  display: none !important;
+}
+
+@keyframes sheetReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.letter-sheet__topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 253, 249, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(205, 168, 95, 0.28);
+}
+
+.letter-sheet__date-badge {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--burgundy-800);
+}
+
+.letter-sheet__top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.icon-pill {
+  min-height: 36px;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--gold-300);
+  background: #fbf3e4;
+  color: var(--burgundy-900);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-close-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 38px;
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(92, 22, 38, 0.2);
+  background: transparent;
+  color: var(--ink-700);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  background: var(--burgundy-tint);
+  color: var(--burgundy-900);
+}
+
+/* Pestañas del Día 1 */
+.day1-tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  background: var(--bg-parchment);
+  border-bottom: 1px solid rgba(205, 168, 95, 0.32);
+}
+
+.day1-tab {
+  flex: 1;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-700);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.day1-tab.is-active {
+  background: var(--burgundy-800);
+  color: var(--bg-cream);
+  box-shadow: 0 4px 12px rgba(92, 22, 38, 0.22);
+}
+
+.day1-tab__badge {
+  font-style: normal;
+  font-size: 0.72rem;
+  padding: 0.08rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(205, 168, 95, 0.25);
+  color: inherit;
+}
+
+.day1-tab.is-active .day1-tab__badge {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Marco interno de papel */
+.letter-paper-frame {
+  position: relative;
+  margin: 1rem;
+  padding: 1.65rem 1.25rem 1.85rem;
+  border: 1px solid rgba(205, 168, 95, 0.38);
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at top center, rgba(205, 168, 95, 0.07), transparent 60%),
+    var(--bg-sheet);
+}
+
+.letter-paper-frame--friend {
+  margin: 0.75rem 0 1rem;
+}
+
+.letter-header {
+  text-align: center;
+  margin-bottom: 1.6rem;
+}
+
+.letter-header__kicker {
+  margin: 0 0 0.45rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--gold-700);
+  font-weight: 600;
+}
+
+.letter-header__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 5vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.16;
+  color: var(--burgundy-950);
+}
+
+.letter-header__ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+  color: var(--gold-600);
+}
+
+.letter-header__ornament span {
+  width: 48px;
+  height: 1px;
+  background: var(--gold-300);
+}
+
+.letter-header__ornament i {
+  font-style: normal;
+  font-size: 0.8rem;
+}
+
+/* Fotografía opcional en carta */
+.letter-photo {
+  margin: 0 auto 1.65rem;
+  max-width: 440px;
+  text-align: center;
+}
+
+.letter-photo__frame {
+  padding: 0.65rem 0.65rem 0.85rem;
+  background: #ffffff;
+  border: 1px solid rgba(205, 168, 95, 0.4);
+  box-shadow: 0 10px 24px rgba(43, 9, 17, 0.09);
+  border-radius: 6px;
+}
+
+.letter-photo__frame img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.letter-photo__caption {
+  margin-top: 0.55rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--ink-500);
+}
+
+/* Cuerpo tipográfico de la carta */
+.letter-body {
+  max-width: 56ch;
+  margin: 0 auto;
+  font-family: var(--font-body);
+  font-size: clamp(0.98rem, 2.6vw, 1.07rem);
+  line-height: 1.85;
+  color: var(--ink-900);
+}
+
+.letter-body p {
+  margin: 0 0 1.15rem;
+}
+
+.letter-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Capitular editorial sutil en el primer párrafo */
+.letter-body p:first-child::first-letter {
+  font-family: var(--font-display);
+  font-size: 2.85rem;
+  font-weight: 600;
+  line-height: 0.88;
+  float: left;
+  padding-right: 0.42rem;
+  padding-top: 0.12rem;
+  color: var(--burgundy-800);
+}
+
+/* Canción dedicada */
+.letter-song {
+  max-width: 56ch;
+  margin: 1.65rem auto 0;
+}
+
+.letter-song__embed {
+  margin-bottom: 0.65rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.letter-song__card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-parchment);
+  border: 1px solid rgba(205, 168, 95, 0.45);
+  text-decoration: none;
+  color: var(--ink-900);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.letter-song__card:hover {
+  transform: translateY(-2px);
+  border-color: var(--burgundy-700);
+}
+
+.letter-song__disc {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--burgundy-700), var(--burgundy-950));
+  color: var(--gold-200);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.letter-song__meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.letter-song__eyebrow {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--gold-700);
+  font-weight: 600;
+}
+
+.letter-song__title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--burgundy-950);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.letter-song__arrow {
+  color: var(--burgundy-800);
+  font-weight: 600;
+}
+
+/* Firma de la carta */
+.letter-signature {
+  max-width: 56ch;
+  margin: 1.9rem auto 0;
+  text-align: right;
+}
+
+.letter-signature__line {
+  display: inline-block;
+  width: 72px;
+  height: 1px;
+  background: var(--gold-500);
+  margin-bottom: 0.4rem;
+}
+
+.letter-signature__author {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--burgundy-900);
+}
+
+/* Puente al pie del Día 1 hacia las cartas de amigos */
+.friends-bridge {
+  margin-top: 2.1rem;
+  padding-top: 1.65rem;
+  border-top: 1px dashed var(--gold-300);
+}
+
+.friends-bridge__content {
+  padding: 1.35rem 1.15rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(145deg, #fbf4e7 0%, #f5ead6 100%);
+  border: 1px solid var(--gold-300);
+  text-align: center;
+}
+
+.friends-bridge__eyebrow {
+  margin: 0 0 0.3rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--burgundy-800);
+  font-weight: 600;
+}
+
+.friends-bridge__title {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--burgundy-950);
+}
+
+.friends-bridge__desc {
+  margin: 0 auto 1.05rem;
+  max-width: 440px;
+  font-size: 0.88rem;
+  color: var(--ink-700);
+}
+
+/* ==========================================================================
+   SECCIÓN DE SOBRES Y CARTAS DE AMIGOS (DÍA 1)
+   ========================================================================== */
+.friends-section {
+  padding: 1.35rem 1rem 1.5rem;
+}
+
+.friends-section__header {
+  text-align: center;
+  margin-bottom: 1.35rem;
+}
+
+.friends-section__title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 4.8vw, 2.1rem);
+  color: var(--burgundy-950);
+}
+
+.friends-section__subtitle {
+  margin: 0 auto;
+  max-width: 480px;
+  font-size: 0.88rem;
+  color: var(--ink-500);
+}
+
+.friends-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.friend-envelope-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-parchment);
+  border: 1px solid rgba(205, 168, 95, 0.48);
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  color: inherit;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.friend-envelope-card:hover {
+  transform: translateY(-2px);
+  background: #fbf5ea;
+  box-shadow: var(--shadow-card);
+}
+
+.friend-envelope-card__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, var(--burgundy-700), var(--burgundy-900));
+  border: 1px solid var(--gold-500);
+  color: var(--gold-200);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.friend-envelope-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.friend-envelope-card__author {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--burgundy-950);
+}
+
+.friend-envelope-card__rel {
+  font-size: 0.73rem;
+  color: var(--gold-700);
+  font-weight: 500;
+}
+
+.friend-envelope-card__title {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--ink-700);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.friend-envelope-card__status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--burgundy-800);
+  flex-shrink: 0;
+}
+
+.friend-reader__nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.friend-reader__counter {
+  font-size: 0.78rem;
+  color: var(--ink-500);
+  font-variant-numeric: tabular-nums;
+}
+
+.friend-reader__pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+/* Botones reutilizables */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--burgundy-900);
+  background: var(--burgundy-800);
+  color: var(--bg-cream);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--burgundy-900);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(92, 22, 38, 0.25);
+  background: var(--bg-sheet);
+  color: var(--burgundy-900);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--bg-parchment);
+}
+
+.btn-secondary:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.text-link-btn {
+  border: none;
+  background: transparent;
+  padding: 0.35rem 0;
+  color: var(--burgundy-800);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.text-link-btn:hover {
+  text-decoration: underline;
+}
+
+/* Barra inferior de navegación entre días en el modal */
+.letter-sheet__bottom-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.9rem 1rem 1.1rem;
+  background: var(--bg-parchment);
+  border-top: 1px solid rgba(205, 168, 95, 0.28);
+}
+
+.nav-day-btn {
+  min-height: 40px;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(92, 22, 38, 0.2);
+  background: var(--bg-sheet);
+  color: var(--burgundy-900);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav-day-btn--center {
+  margin: 0 auto;
+  background: transparent;
+  border-color: transparent;
+  color: var(--ink-500);
+}
+
+.nav-day-btn:hover {
+  background: #fff;
+  color: var(--burgundy-950);
+}
+
+/* ==========================================================================
+   BREAKPOINTS RESPONSIVOS (TABLET Y ESCRITORIO)
+   ========================================================================== */
+@media (min-width: 640px) {
+  .hero {
+    padding: 3.6rem 1.5rem 2.1rem;
+  }
+
+  .toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .toolbar__progress {
+    min-width: 240px;
+  }
+
+  .filter-btn {
+    flex: initial;
+  }
+
+  .calendar-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.05rem;
+  }
+
+  .day-card {
+    min-height: 190px;
+    padding: 1.15rem 1.1rem 1rem;
+  }
+
+  .day-card--birthday {
+    padding: 1.85rem 2rem 1.6rem;
+  }
+
+  .modal__container {
+    padding: 2.2rem 1.5rem 3rem;
+  }
+
+  .letter-paper-frame {
+    margin: 1.35rem;
+    padding: 2.35rem 2.5rem 2.4rem;
+  }
+
+  .friends-section {
+    padding: 1.75rem 1.65rem 2rem;
+  }
+
+  .friends-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .calendar-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
