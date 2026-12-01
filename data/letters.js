@@ -141,24 +141,6 @@ window.FRIEND_LETTERS = [
     fotoPie: "",
     cancion: "",
     cancionTitulo: ""
-  },
-  {
-    id: "brenda",
-    titulo: "Por un cumpleaños inolvidable y muchos triunfos más",
-    autor: "Brenda",
-    firma: "Con cariño, Brenda",
-    relacion: "Amiga de la universidad",
-    color: "coral",
-    mensaje: [
-      "Sé que hoy es un día muy especial y quiero aprovecharlo para desearte un cumpleaños inolvidable, lleno de alegría, buenos momentos y rodeada de las personas que más quieres.",
-      "Compartir clases y proyectos contigo en la universidad fue un gusto. Admiro muchísimo tu dedicación, tu compañerismo y toda la energía que le pones a cada cosa que haces.",
-      "No tengo ninguna duda de que ese mismo esfuerzo te llevará muy lejos. En este nuevo año de vida, te deseo los mejores éxitos en tus estudios, en tus próximos retos profesionales y en cada meta personal que te propongas. Que nunca te falte salud, motivación y motivos para celebrar.",
-      "¡Disfruta muchísimo tu día y que vengan muchos triunfos más!"
-    ],
-    foto: "",
-    fotoPie: "",
-    cancion: "",
-    cancionTitulo: ""
   }
 ];
 
