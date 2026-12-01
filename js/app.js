@@ -1063,7 +1063,8 @@
       : `De ${friend.autor || "tus amigos"} para ti`;
     dom.friendTitle.textContent = friend.titulo || `¡Feliz cumpleaños!`;
     renderBodyParagraphs(dom.friendBody, friend.mensaje);
-    dom.friendAuthor.textContent = `Con mucho cariño, ${friend.autor || ""}`;
+    dom.friendAuthor.textContent =
+      friend.firma || `Con mucho cariño, ${friend.autor || ""}`;
 
     setupPhotoSection(
       dom.friendPhotoWrap,

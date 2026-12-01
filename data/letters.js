@@ -24,7 +24,7 @@ window.ADVENT_CONFIG = {
   destinataria: "amor",
 
   // Tu firma por defecto
-  remitentePrincipal: "Te amo con todo mi corazón",
+  remitentePrincipal: "Con todo mi amor, Romer 💗",
 
   // Año del calendario y mes (12 = diciembre)
   anio: 2026,
@@ -63,31 +63,25 @@ window.ADVENT_CONFIG = {
  */
 window.FRIEND_LETTERS = [
   {
-    id: "amigo-1",
-    titulo: "Por mil risas y cafés más contigo",
-    autor: "Camila",
+    id: "celeste",
+    titulo: "Para mi querida Ivoncita",
+    autor: "Celeste",
+    firma: "Att: Cele 💗",
     relacion: "Tu mejor amiga",
-    color: "rose", // Opcional: "rose", "gold", "emerald", "lavender", "coral"
+    color: "rose",
     mensaje: [
-      "¡Feliz cumpleaños, amiga hermosa! Qué suerte tan grande la mía de coincidir contigo en esta vida y de verte crecer, brillar y lograr todo lo que te propones.",
-      "Gracias por ser refugio, risa asegurada y el abrazo más sincero cuando más hace falta. Espero que este nuevo año te regale viajes inolvidables, paz en el corazón y todos los sueños por los que tanto trabajas.",
-      "¡Te quiero muchísimo! Hoy celebramos tu vida a lo grande."
-    ],
-    foto: "", // Ej: "assets/fotos/amiga-1.jpg"
-    fotoPie: "Una de nuestras tardes favoritas",
-    cancion: "",
-    cancionTitulo: ""
-  },
-  {
-    id: "amigo-2",
-    titulo: "Que nunca cambie esa luz tan tuya",
-    autor: "Mateo",
-    relacion: "Amigo de toda la vida",
-    color: "emerald",
-    mensaje: [
-      "¡Feliz vuelta al sol! Empezar diciembre siempre es sinónimo de celebrar tu cumple y recordar todas las anécdotas que hemos acumulado.",
-      "Eres de esas personas que hacen que cualquier lugar se sienta en casa. Disfruta muchísimo tu día, déjate consentir como te mereces y guarda energías para celebrar pronto.",
-      "¡Un abrazo gigante!"
+      "En este día tan especial para ti, quiero expresarte todo el cariño que te tengo, a lo mejor estas palabras no alcancen para expresar todo el cariño, la admiración y la gratitud que siento por ti, pero te aseguro que nacen desde el fondo de mi corazón.",
+      "En este momento agradezco a la vida por ponerte en mi camino. A lo mejor me verás llevarme bien con los chicos, pero tú te convertiste en mucho más que una simple amiga, eres mi MEJOR AMIGA y parte de mi familia. Nunca pensé que dentro de la universidad encontraría una amistad tan bonita, tan real y tan especial como la tuya.",
+      "Durante todo este tiempo hemos compartido muchas cosas; como ir a clases, hacer trabajos juntas, hacer llamadas para chismear, compartir nuestras preocupaciones, risas y tantos otros momentos, por eso y muchas cosas más, te convertiste en una de mis personas favoritas y, sin darme cuenta, en mi lugar seguro.",
+      "Admiro muchísimo la persona que eres. Tienes un instinto cuidador que pocas personas poseen. Gracias por preocuparte por mí y por cuidarme incluso en los pequeños detalles y hacerme sentir protegida, es algo que valoro más de lo que imaginas. Gracias por tener ese corazón tan bonito, por tu amabilidad y por esa disposición que siempre tienes para todo.",
+      "Admiro tu capacidad de seguir adelante incluso cuando las cosas no son fáciles, de encontrar fuerzas donde quizás otros se rendirían y por demostrarnos que eres mucho más fuerte de lo que a veces crees.",
+      "Quiero que sepas que no eres solamente mi mejor amiga; eres esa persona con la que puedo ser yo misma, con quien puedo compartir mis alegrías, mis preocupaciones, mis ocurrencias y hasta mis momentos más difíciles. Eres la tranquilidad que encuentro en medio de tantas cosas, ese abrazo que reconforta incluso sin necesidad de palabras y esa amistad que hace que la vida para mí sea un lugar mucho más bonito.",
+      "Gracias por cuidarme tanto, por tu paciencia, por tu compañía y por cada pequeño gesto que quizás para ti parece insignificante, pero que para mí significa muchísimo. Ojalá la vida te devuelva todo el amor que entregas a quienes tenemos la suerte de conocerte.",
+      "En este nuevo año de vida deseo que nunca pierdas esa esencia tan linda que te caracteriza. Que cumplas cada uno de tus sueños y que recuerdes lo increíble, inteligente, fuerte y maravillosa que eres.",
+      "Y, sobre todo, espero que la vida me permita seguir compartiendo contigo muchísimos cumpleaños más, más anécdotas, más risas y más recuerdos que algún día podamos recordar con alegría y tener la satisfacción de mirar hacia atrás y decir: ¡qué bonito fue coincidir juntas!",
+      "A lo mejor no soy tan buena amiga contigo como me gustaría serlo, es algo que siempre me cuestiono, a lo mejor dirás que sí soy una buena amiga, pero ya quisiera yo tener esa calidad de amistad que tú me brindas. De todas las personas que conozco eres la que mejor me comprende y te agradezco otra vez por eso. Prometo mejorar como persona y como amiga, y entregarte una mejor versión de mí misma. Nunca olvides lo mucho que me importas y lo tanto tanto que te quiero. Gracias por ser todo lo que necesito, tu sola compañía hace que me sienta mejor.",
+      "Por último y para ya no aburrirte más, quiero que sepas que no estás sola, estoy segura que tienes maravillosas personas que están al lado tuyo, como tu familia que te quiere tanto y obviamente yo.",
+      "Te quiero muchísimo. Nunca dudes de lo especial que eres para mí. Feliz cumple Ivoncita; sin llorar por favor...."
     ],
     foto: "",
     fotoPie: "",
@@ -95,14 +89,71 @@ window.FRIEND_LETTERS = [
     cancionTitulo: ""
   },
   {
-    id: "amigo-3",
-    titulo: "Brindo por todo lo bonito que viene para ti",
-    autor: "Valeria",
-    relacion: "Cómplice de aventuras",
+    id: "fabio",
+    titulo: "Feliz cumple oie",
+    autor: "Fabio",
+    firma: "Tu amigo, Fabio",
+    relacion: "Gran amigo",
+    color: "emerald",
+    mensaje: [
+      "Feliz cumple oie. Más allá de las bromas de siempre, hoy quería desearte lo mejor de verdad.",
+      "Eres una de esas amistades que da gusto tener porque siempre estás ahí con buena vibra, escuchando y sacando una sonrisa hasta en los días más pesados. Me alegra un montón ver lo bien que te está yendo ahorita y lo feliz que estás, porque se nota que le pones ganas a todo y te mereces que te pasen cosas buenas.",
+      "Espero que disfrutes muchísimo tu día con los tuyos, que la pases chill y que este año venga con puras cosas buenas en la universidad y en tu vida. Ya sabes que cuando necesites hablar, desahogarte o simplemente pasar el rato, acá tienes un amigo. Pásala increíble hoy."
+    ],
+    foto: "",
+    fotoPie: "",
+    cancion: "",
+    cancionTitulo: ""
+  },
+  {
+    id: "angela",
+    titulo: "Que cada deseo que pidas hoy se haga realidad",
+    autor: "Angela",
+    firma: "Un abrazoteee, Angela",
+    relacion: "Amiga",
     color: "lavender",
     mensaje: [
-      "¡Muy feliz cumpleaños! Deseo que esta nueva etapa llegue cargada de alegría tranquila, proyectos que te ilusionen y personas que te quieran bonito todos los días.",
-      "Gracias por tu nobleza, tu sentido del humor y tu forma tan especial de cuidar a quienes quieres. ¡Disfruta muchísimo tu 1 de diciembre!"
+      "Ivonne, desearte que lo pases de lo mejor en este día muy especial en compañía de los chicos y de tu familia, capaz no seamos tan cercanas pero te aprecio bastante y agradezco mucho tu amistad.",
+      "Que la vida te sorprenda de la mejor manera posible, que te dé mucha salud y momentos inolvidables.",
+      "Que cada deseo que pidas hoy se haga realidad y que la felicidad siempre te acompañe."
+    ],
+    foto: "",
+    fotoPie: "",
+    cancion: "",
+    cancionTitulo: ""
+  },
+  {
+    id: "alvaro",
+    titulo: "Después de la tormenta siempre sale el arcoíris",
+    autor: "Alvaro",
+    firma: "Te quiero mucho, Alvaro",
+    relacion: "Tu segunda familia",
+    color: "gold",
+    mensaje: [
+      "Hola Ivone, siendo hoy 1 de diciembre, desearte un feliz cumpleaños, eres una gran persona y espero que el día de hoy la pases genial, que todas tus metas se cumplan, porque yo sé que tú quieres o amas la carrera en la que estamos actualmente, y sé que esa carrera te va a traer muchas cosas buenas. Créeme que académicamente y personalmente también eres una persona destacada, que siempre ha querido sobresalir, que siempre ha querido hacer las cosas bien.",
+      "Obviamente todo el mundo comete errores, porque los errores son parte de la vida, de los errores se aprende, nunca tengas miedo de equivocarte, porque justamente estas equivocaciones son las que nos traen mucha más sabiduría, oportunidades, aprendizaje sobre todo, porque de las cosas positivas nunca se ha aprendido nada, y si es que algo positivo pasa en tu vida es porque algo negativo ya pasó; como dicen, después de la tormenta sale el arcoíris, y eso es verdad, las cosas siempre cambian, las cosas siempre mejoran.",
+      "Me alegra mucho verte feliz con Romer, puesto que es una persona que ha alegrado tu vida mucho, y es algo que mereces: mereces estar tranquila, feliz, es algo que siempre has merecido desde hace tiempo. Desde que te conocí en sí, recuerdo y agradezco también al destino por haber ido a esa parroquia, puesto que ahí conocí a personas geniales, sobre todo a ti, que nunca pensé que te convertirías en una de las personas más importantes en mi vida, junto a mi familia y a mi segunda familia también, que son ustedes, todo mi grupo de amigos.",
+      "La verdad soy muy afortunado de tenerlos a todos ustedes, y también quiero agradecerte personalmente a ti por haberme apoyado siempre, también por haberme criticado algunos errores que tuve, puesto que uno como ser humano es muy incapaz de reconocer sus propios errores y siempre atribuye responsabilidad a agentes externos, por lo cual tú me hiciste darme cuenta de varias cosas que hacía mal o que quizá debería dejar de hacer.",
+      "La verdad todos ustedes son una fuente de fuerza para mí: tú, Celeste, Brenda, Aarón, Romer, todo nuestro grupito, porque siempre han sabido cómo poder aconsejarme o guiarme en las decisiones que he tomado. La verdad han sido varios cumpleaños en los cuales he estado presente, y me alegra que me hayas dejado formar parte de tu vida.",
+      "Espero que hoy sea un día muy feliz para ti, que todo marche bien en tu vida, y si necesitas algo más adelante o si quieres conversar con alguien o si algo pasa, tú sabes que siempre voy a estar para ti, así como tú estuviste para mí. Sé que casi nunca lo he dicho, pero te quiero y, nada, gracias por todo, gracias por cada momento, por acompañarme en mi sufrimiento, por cada risa y también por cada llanto, aunque nunca he sido mucho de llorar, pero ustedes son las personas que más han tocado mi corazón. Feliz cumpleaños, Ivone."
+    ],
+    foto: "",
+    fotoPie: "",
+    cancion: "",
+    cancionTitulo: ""
+  },
+  {
+    id: "brenda",
+    titulo: "Por un cumpleaños inolvidable y muchos triunfos más",
+    autor: "Brenda",
+    firma: "Con cariño, Brenda",
+    relacion: "Amiga de la universidad",
+    color: "coral",
+    mensaje: [
+      "Sé que hoy es un día muy especial y quiero aprovecharlo para desearte un cumpleaños inolvidable, lleno de alegría, buenos momentos y rodeada de las personas que más quieres.",
+      "Compartir clases y proyectos contigo en la universidad fue un gusto. Admiro muchísimo tu dedicación, tu compañerismo y toda la energía que le pones a cada cosa que haces.",
+      "No tengo ninguna duda de que ese mismo esfuerzo te llevará muy lejos. En este nuevo año de vida, te deseo los mejores éxitos en tus estudios, en tus próximos retos profesionales y en cada meta personal que te propongas. Que nunca te falte salud, motivación y motivos para celebrar.",
+      "¡Disfruta muchísimo tu día y que vengan muchos triunfos más!"
     ],
     foto: "",
     fotoPie: "",
@@ -120,19 +171,21 @@ window.ADVENT_LETTERS = [
   {
     dia: 1,
     esCumpleanos: true,
-    etiquetaEspecial: "🎂 Feliz Cumpleaños, mi amor · Sobre Principal",
-    titulo: "¡Feliz cumpleaños, amor! Hoy empieza tu mes favorito",
-    autor: "Con todo mi amor, siempre tuyo",
+    etiquetaEspecial: "🎂 Feliz Cumpleaños, mi amor · Carta Principal",
+    titulo: "¡Feliz cumpleaños, mi amor! 💗",
+    autor: "Romer 💗",
     mensaje: [
-      "¡Feliz cumpleaños, mi amor! Si estás leyendo esto, ya dieron las 00:00 del 1 de diciembre y acaba de empezar oficialmente tu nuevo año de vida. No quería darte un regalo que durara un solo rato: quería regalarte algo que te abrazara todo el mes.",
-      "Hoy celebro tu vida, tu ternura, tu risa cuando algo te toma por sorpresa, tu valentía y esa manera tan mágica que tienes de hacerme feliz con solo estar cerca.",
-      "Preparé 24 sobres para ti: cada medianoche desde hoy hasta Nochebuena podrás abrir uno nuevo. Pero en este primer sobre no vengo solo: aquí mismo te esperan también las cartas sorpresa que escribieron tus amigos para celebrarte hoy.",
-      "Pide un deseo bien grande, amor. Yo ya pedí el mío: seguir caminando de tu mano hoy y todos los diciembres que nos esperan."
+      "Mi amor, hoy es tu cumpleaños y quiero que sepas que me haces inmensamente feliz. Sé que llevamos alrededor de 5 meses juntos, y solo quiero decirte que han sido los mejores 5 meses que pude vivir, amor. Me haces muy feliz, me encanta cómo eres y la persona tan increíble que tengo a mi lado.",
+      "Sé que también hemos tenido nuestros días malos, pero me llena el corazón saber que podemos superar esas cosas juntos. Quiero que sigamos afrontando todo lo que venga, sean momentos buenos o difíciles, porque al final de eso se trata mi amor: de apoyarnos mutuamente cuando lo necesitamos y de estar allí como soporte cuando el otro sienta que va a caer.",
+      "Sin más, quiero agradecerte en este día tan especial por compartir tu vida y tu tiempo conmigo, por dejarme ser parte de tus alegrías, tus enojos, tus tristezas, y por ser simplemente tú. Eres una niña muy maravillosa de la cual estoy perdidamente enamorado y con la que quiero compartir todo el tiempo posible. Cuando estoy contigo me siento feliz, tranquilo y en confianza; siento que puedo ser yo mismo sin tener que aparentar nada. Me gusta muchísimo estar a tu lado, compartir momentos contigo y disfrutar de tu compañía.",
+      "Quiero que tengas algo muy claro hoy y siempre, amor: eres una persona demasiado importante para mí y lo que siento por ti es algo que quiero cuidar. No quiero que dudes nunca de lo mucho que te amo ni de lo especial que eres en mi vida.",
+      "¡Feliz cumpleaños, mi amor! Que seas muy feliz hoy y siempre 💗🥹",
+      "Te amooooooooooo!!!!! 💗"
     ],
     foto: "", // Ej: "assets/fotos/cumple.jpg"
-    fotoPie: "Celebrando a mi persona favorita en el mundo",
-    cancion: "https://open.spotify.com/track/3dYD57lRAUcMHufyqn9GcI",
-    cancionTitulo: "Nuestra canción para empezar tu cumpleaños"
+    fotoPie: "",
+    cancion: "",
+    cancionTitulo: ""
   },
   {
     dia: 2,
