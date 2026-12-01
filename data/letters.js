@@ -141,6 +141,26 @@ window.FRIEND_LETTERS = [
     fotoPie: "",
     cancion: "",
     cancionTitulo: ""
+  },
+  {
+    id: "aaron",
+    titulo: "¡Feliz cumpleaños, Ivonciña!",
+    autor: "Aaron",
+    firma: "Un abrazote fuerte, Aaron",
+    relacion: "Gran amigo",
+    color: "coral",
+    mensaje: [
+      "Feliz día, Iv. El día de hoy espero q la pases súper bien junto a tus papis y disfrutes mucho junto a todas las personas q te acompañen en este día tan especial y, claro, junto al mastodonte jsjsjs. Espero q la pases genial, q disfrutes cada instante xq te lo mereces. Eres una persona increíble, una chica fantástica y una de las mejores personas q pude haber conocido.",
+      "De todo corazón, Ivonciña, deseo q la pases genial, q disfrutes cada instante xq de eso se trata, ¿no? Olvídate de todo, olvídate de las tareas de la U x un momento, de los trabajos, de las preocupaciones, de todo, y disfruta este día junto a todas las personas q te aman. Olvídate del mundo x un momento y sé feliz. Hoy es tu día y espero q te lleves muchos recuerdos bonitos de él.",
+      "Solo puedo decirte gracias x ser esa persona q siempre me apoyó, q siempre estuvo para mí. Gracias x cada consejo, x brindarme siempre todo tu apoyo incondicional, x preocuparte x mí, x sacarme una sonrisa aun cuando lo único q quería era estar solo para pensar, x escucharme y tenerme paciencia, incluso en aquellos momentos en los q ni yo mismo sabía cómo explicar lo q me pasaba. Gracias x todo, Ivoncita, de verdad te aprecio mucho.",
+      "Quizás no te lo diga muy seguido, pero valoro muchísimo cada pequeño detalle y cada momento compartido contigo. Gracias también x integrarme a esa linda familia q tienes con los chicos, x hacerme sentir parte de ella y x todos esos momentos de risas y ocurrencias q hemos compartido.",
+      "Espero q puedas cumplir cada una de tus metas, cada uno de tus sueños y q nunca dudes de lo increíble q eres y de todo lo q eres capaz de lograr. Espero q la vida te devuelva todo ese cariño y esa alegría q tú les brindas a las personas q te rodean, xq de verdad te mereces muchas cosas bonitas. Y así como tú estuviste para mí en muchos momentos, quiero q sepas q también puedes contar conmigo cuando lo necesites.",
+      "Bueno, solo decirte eso, Iv, q te deseo lo mejor del mundo, q la pases genial, q disfrutes mucho, q hoy es tu día. Sonríe y nunca dejes de hacerlo, xq te mereces más q nadie ser feliz. Nunca pierdas esa forma tan bonita de ser q tienes y q hace q las personas a tu alrededor te aprecien tanto. Disfruta mucho de tu día, Iv. Te mando un abrazote fuerte, fuerte y espero q este nuevo añito de vida esté lleno de cosas bonitas, muchas alegrías y momentos inolvidables. ¡Feliz cumpleaños, Ivonciña! Tqm, nunca lo olvides."
+    ],
+    foto: "",
+    fotoPie: "",
+    cancion: "",
+    cancionTitulo: ""
   }
 ];
 
