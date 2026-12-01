@@ -1249,11 +1249,13 @@ body.modal-open {
   position: relative;
   z-index: 2;
   width: 100%;
+  max-height: 92vh;
   max-height: 94dvh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: block;
   overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -1405,11 +1407,12 @@ body.modal-open {
 /* --- HOJA DE LECTURA DE CARTA --- */
 .letter-sheet {
   width: min(100%, 700px);
+  margin: 0 auto;
   background: var(--bg-sheet);
   border-radius: 26px 26px 0 0;
   border-top: 2px solid var(--gold-300);
   box-shadow: 0 -10px 45px rgba(30, 5, 14, 0.4);
-  overflow: hidden;
+  overflow: visible;
   animation: sheetSlideUp 0.42s var(--ease-spring);
 }
 
@@ -1445,7 +1448,8 @@ body.modal-open {
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.65rem 1rem;
-  background: rgba(255, 253, 249, 0.95);
+  border-radius: 26px 26px 0 0;
+  background: rgba(255, 253, 249, 0.96);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(209, 59, 107, 0.14);
 }
@@ -2101,6 +2105,7 @@ body.modal-open {
   }
 
   .modal__container {
+    max-height: 90vh;
     max-height: 90dvh;
   }
 
