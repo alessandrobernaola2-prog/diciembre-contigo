@@ -192,12 +192,11 @@ window.ADVENT_LETTERS = [
   },
   {
     dia: 2,
-    titulo: "La resaca bonita de tu cumpleaños",
-    autor: "Te amo, mi amor",
+    titulo: "Lo hermoso de coincidir contigo, mi amor 💓",
+    autor: "De quien te ama con todo su corazón. 💓",
     mensaje: [
-      "Ayer fue tu gran día, amor, pero para mí un solo día jamás alcanza para festejar todo lo que eres.",
-      "Hoy abres tu segundo sobre para recordarte que tu celebración sigue: en tu mañana tranquila, en tus metas nuevas y en todo lo que te quiero.",
-      "Que hoy tengas un día precioso y lleno de sonrisas."
+      "Esta es la segunda carta amor, en esta carta quiero recordarte lo hermoso que fue que coincidas en mi vida, eres una persona tan única y especial, con una energía única, esa que te hace ser tan tú, eres una persona tan maravillosa amor, desde tu dedicación y esfuerzo que le pones a lo que haces hasta tus infinitas ganas de dormir.",
+      "Me alegra mucho poder compartir mi vida contigo, haces tan especial mi forma de vivir, con tus risas, tus dramas, tus ocurrencias, espero que como pareja podamos superar todos los obstáculos que se nos presenten, recordarte que te amo mucho mi amor, con todo mi corazón, quiero compartir todo momento contigo y quiero estar para cualquier momento tuyo amor ya sea bueno o malo, quiero estar para ti sin importar lo que sea."
     ],
     foto: "",
     cancion: ""
