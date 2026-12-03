@@ -203,12 +203,15 @@ window.ADVENT_LETTERS = [
   },
   {
     dia: 3,
-    titulo: "El momento en que supe que eras tú",
-    autor: "Siempre contigo",
+    titulo: "Seguir construyendo esto tan bonito contigo ❤️",
+    autor: "Te amo muchísimo, mi amor ❤️",
     mensaje: [
-      "Hay recuerdos que guardo como tesoros, amor, y uno de mis favoritos es darme cuenta de la paz que sentía cada vez que estaba contigo.",
-      "No hizo falta nada complicado: bastó escucharte hablar de lo que te gusta y sentir cómo el tiempo pasaba distinto a tu lado.",
-      "Gracias por llegar a mi vida para hacerla tan bonita."
+      "Amor: Quiero que sepas que me haces inmensamente feliz. No sé si te lo digo tantas veces como debería, pero me encanta tenerte en mi vida. Me encanta saber que cuento contigo, que estás pendiente de mí y que te preocupas por cómo estoy. Quizás para ti sean pequeños detalles, pero para mí significan muchísimo. Amo esa manera que tienes de cuidarme, de preocuparte por mí cuando lo necesito y de hacerme sentir que no estoy solo. Son esas cosas las que hacen que te quiera cada día más.",
+      "No quiero que pienses que no valoro todo lo que haces por mí, porque créeme que sí. Agradezco muchísimo que hayas llegado a mi vida, que me permitas conocerte cada día un poquito más y que compartas conmigo tantos momentos. Me gusta estar contigo, conversar contigo, reír contigo y simplemente disfrutar de tu compañía. Incluso los momentos más sencillos se vuelven especiales cuando los comparto a tu lado.",
+      "Sé que no todo ha sido perfecto. Hemos tenido diferencias, discusiones y momentos en los que quizás no hemos sabido entendernos de la mejor manera. Pero hay algo que valoro muchísimo de nosotros: que, a pesar de todo, seguimos teniendo las ganas de intentarlo, de no rendirnos y de seguir construyendo esto tan bonito que tenemos. Yo quiero seguir haciéndolo contigo. Quiero que aprendamos el uno del otro, que sepamos comprendernos mejor y que cada dificultad nos ayude a conocernos y querernos de una manera más bonita.",
+      "También quiero pedirte perdón si alguna vez no he sido lo que esperabas, si en algún momento no he sabido actuar como necesitabas o si mis acciones no han demostrado todo lo que siento por ti. Nunca quisiera hacerte sentir que no eres importante para mí. Estoy aprendiendo, y quiero seguir aprendiendo a quererte de la manera en que mereces.",
+      "Amor, pienso en el futuro y me gusta imaginarte en él. Me gustaría disfrutar la vida contigo, conocer lugares, vivir experiencias, cumplir sueños, descubrir cosas nuevas y tener muchísimas historias que algún día podamos recordar juntos. Quiero vivirlo todo contigo, tanto los días extraordinarios como esos días comunes en los que no necesitamos hacer nada especial para ser felices.",
+      "No sé qué nos tenga preparado la vida, pero sí sé que hoy me siento muy feliz de tenerte a mi lado y que quiero seguir eligiendo compartir mis días contigo. No quiero que olvides lo mucho que te amo, lo importante que eres para mí y que, si de mí depende, siempre voy a dar lo mejor de mí para cuidar lo que estamos construyendo."
     ],
     foto: "",
     cancion: ""
