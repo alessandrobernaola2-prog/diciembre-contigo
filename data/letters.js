@@ -218,34 +218,40 @@ window.ADVENT_LETTERS = [
   },
   {
     dia: 4,
-    titulo: "Pequeñas cosas tuyas que me enamoran",
-    autor: "Tu amor",
+    titulo: "Nuestras llamadas y el día que te pedí ser novios ❤️",
+    autor: "Te amo muchísimo, mi niña. ❤️",
     mensaje: [
-      "Hoy quiero contarte mis detalles favoritos de ti: tus gestos cuando te concentras, cómo te brillan los ojos cuando pruebas algo rico y la dulzura de tu voz cuando me cuentas tu día.",
-      "Me enamoras en los planes grandes, pero todavía más cuando simplemente eres tú."
+      "Holaa amor, no sé en qué momento leerás esto o cuándo lo harás, espero te esté gustando el calendario que te hice, quizá no es lo que esperas o quizá no es como lo quieras, pero créeme que lo hice con mucho amor y ojalá sí te guste, nunca hice cartas, no soy bueno haciendo estas cosas, no sé escribir lo que siento, pero sé que por ti siento mucho, sé que eres una persona muy importante en mi vida y si algo que me gusta es que casi todas las noches tenemos nuestras llamadas, quizá no siempre son de muchas risas pero yo siento que nos hacen conectar y sentirnos cerca, son pocas las veces que no hablamos antes de dormir, y para mí ese espacio se ha vuelto tan especial que ya es parte de lo que hace que mi día termine bien. Me encanta escucharte, saber cómo estuviste y compartir ese ratito que es solo nuestro.",
+      "Amo esa parte de ti en la que eres como una niña, mi niña, tienes una ternura tan tuya que me derrite, me hace solo mirarte sonreír y pensar en qué sería de mí sin ti y realmente no hay nada, pintaste mi vida amor y te agradezco mucho por eso.",
+      "Y a la vez, admiro muchísimo lo valiente que eres, hay una fuerza en ti que me inspira un montón, y me siento muy orgulloso de la mujer tan valiente que eres.",
+      "Hoy también me acordé de cuando te pedí ser novios. Estaba tan nervioso que casi no me creía lo que estaba haciendo, pero lo hice porque quería que supieras lo mucho que me importabas, desde ese momento hasta hoy, seguir eligiéndote y teniéndote en mi vida ha sido de las cosas más bonitas que me han pasado.",
+      "No te lleno de promesas porque sé que no te gustan, pero sí quiero que sepas lo que siento: te amo con todo de mí y eres con quien quiero compartir mi vida. Sé que no soy la mejor persona, pero de verdad quiero serlo para ti, ir mejorando cada día para darte lo mejor de mí."
     ],
     foto: "",
     cancion: ""
   },
   {
     dia: 5,
-    titulo: "Una canción que me lleva directo a ti",
-    autor: "Con todo mi cariño",
+    titulo: "La suerte de tenerte en mi vida 💓",
+    autor: "Te amo con todo mi corazón. 💓",
     mensaje: [
-      "Hay canciones que ya no puedo escuchar sin pensar inmediatamente en ti, mi amor. Tienen tu nombre escrito en cada nota.",
-      "Ponte audífonos unos minutos hoy, respira profundo y deja que esta melodía te abrace por mí."
+      "Mi amoooooorrrr holaaaa, buenos días o quizá tardes o noches o madrugadas, no sé en qué momento estés leyendo esto mi amor pero quiero recordarte hoy lo importante que eres para mí, cuando las cosas se ponen difíciles o cuando necesito a alguien, sé que cuento contigo. Amo que me apoyes, que estés ahí para mí y que me hagas sentir acompañado.",
+      "Amor eres una chica maravillosa: buena, atenta, hermosa, divertida, empeñosa y sí, también un poquito renegoncita, que con esa actitud tan tuya haces que todo sea más real y más nuestro. Eres alguien que de verdad es un regalo tener en la vida, de esas personas que cualquier persona quisiera tener cerca, y la suerte de poder llamarte mía es toda mía, eso está confuso jajaja",
+      "Me gustaría tanto que al leer esta carta sientas todo el cariño que puse en cada palabra, que te emocione y te recuerde lo valiosa que eres, te digo desde el fondo de mi corazón que deseo darle tranquilidad a tu vida, hacerte feliz y que disfrutes todo conmigo.",
+      "Gracias por ser como eres y por dejarme estar a tu lado."
     ],
     foto: "",
-    cancion: "https://www.youtube.com/watch?v=450p7goxZqg",
-    cancionTitulo: "Dale play mientras lees tu carta"
+    cancion: ""
   },
   {
     dia: 6,
-    titulo: "Lo orgulloso que estoy de ti",
-    autor: "Tu fan número uno",
+    titulo: "Tus flores, Arequipa y caminar paso a paso ❤️",
+    autor: "Te amo muchísimo, mi amor. ❤️",
     mensaje: [
-      "No sé si te lo dices lo suficiente a ti misma, amor, así que hoy vengo a recordártelo yo: estoy profundamente orgulloso de la mujer que eres.",
-      "Veo las ganas y el corazón que le pones a todo, incluso cuando estás cansada. Nunca dudes de lo lejos que vas a llegar."
+      "Mi niñaaaaaa, hola de nuevo, ahí voy de pesado todos los días hablándote por aquí.",
+      "Sabes, hoy estuve avanzando tus flores, no soy bueno haciendo cosas con mis manos, creo que esas cosas no son para mí, pero tú eres mi motivo y por ti podría hasta hacerte un carro con mis manos sin saber nada de eso, espero que te guste el ramo que te estoy haciendo amor, me estoy preparando mucho para que quede lo más bonito posible y sabes olvidé comprar los palitos para las flores jaja, por lo que te cuento estarás pensando en que te escribí esto hace mucho, perdón si no es más actual amor, pero trato de tenerlo todo listo para tu cumple, espero que me salgan bien todas las cositas que te estoy preparando y ojalá te gusten amor, en serio espero que sí porque realmente lo estoy haciendo solo yo y lo hago con mucho amor.",
+      "Al escribir esta carta me viene a la mente ese recuerdo tan bonito de cuando estuvimos en Arequipa, me encantaría volver a dormir contigo así como lo hicimos allá, sentir esa calma y esa cercanía amor en verdad lo extraño mucho, deseo poder volver a estar así, sin embargo no tenemos que correr ni adelantarnos a nada, me encanta la idea de que vayamos paso a paso, sin prisas, disfrutando de cada etapa tal como llega, disfrutando tanto los momentos grandes como los más sencillos, quiero que disfrutes todo a mi lado y que sientas que este espacio que estamos construyendo es un lugar bonito para ti, con mis ganas sinceras de caminar a tu lado, de cuidarte y de seguir viviendo momentos que nos hagan sonreír.",
+      "Eres muy especial para mí, hoy y siempre."
     ],
     foto: "",
     cancion: ""
