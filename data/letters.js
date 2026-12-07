@@ -258,55 +258,65 @@ window.ADVENT_LETTERS = [
   },
   {
     dia: 7,
-    titulo: "Tu primera semana de diciembre",
-    autor: "Te amo",
+    titulo: "Siempre en primera fila aplaudiéndote ❤️",
+    autor: "Te amo muchísimo, mi niña. ❤️",
     mensaje: [
-      "Ya pasó una semana desde tu cumpleaños y cada día confirmo que mi lugar favorito en el mundo es donde sea que estés tú.",
-      "Esta carta vale por un abrazo larguísimo y lleno de besos apenas nos veamos."
+      "Holaa mi amor, espero que hoy hayas tenido un día bonito, o si recién lo estás empezando, deseo que sea increíble, hoy recordé lo mucho que quieres y te esfuerzas en la carrera amor y de verdad que admiro muchísimo tu dedicación y tus ganas de salir adelante.",
+      "A veces quisiera poder quitarte un poquito del estrés o del cansancio que cargas, pero como no siempre se puede, quiero que al menos tengas claro que aquí estoy yo para escucharte, para engreírte y para recordarte lo capaz que eres de lograr todo lo que te propones.",
+      "No te exijas de más ni te olvides de respirar un ratito, estoy súper orgulloso de la mujer tan aplicada, inteligente y valiente que tengo a mi lado.",
+      "Sigue brillando así como lo haces, que yo siempre voy a estar en primera fila aplaudiéndote."
     ],
     foto: "",
     cancion: ""
   },
   {
     dia: 8,
-    titulo: "La paz que siento contigo",
-    autor: "Con amor",
+    titulo: "La paz de estar contigo en tu espacio 💓",
+    autor: "Te amo con todo mi corazón, mi amor. 💓",
     mensaje: [
-      "Me encanta cuánto nos reímos juntos, pero amo todavía más esa tranquilidad tan nuestra cuando simplemente nos abrazamos en silencio.",
-      "Estar contigo se siente como llegar a casa, mi amor."
+      "Mi amoooor, aquí estoy de nuevo cumpliendo con mi misión diaria de recordarte cuánto te amo jajaja.",
+      "Sabes amor, hoy pensé en lo mucho que disfruto los ratos que pasamos juntos en tu casa. A veces uno piensa que para tener una cita bonita hay que salir a mil lugares, pero contigo me he dado cuenta de que mi plan favorito es simplemente estar ahí contigo, en tu espacio, conversando de cualquier tontería o simplemente estando cerca.",
+      "Me da una paz increíble estar a tu lado en esos momentos tan tranquilos, ver cómo eres en tu día a día, compartir un ratito en tu casa y sentir esa confianza tan bonita entre nosotros hace que me sienta en el lugar correcto, contigo hasta el silencio se siente cómodo y bonito.",
+      "Gracias por abrirme las puertas de tu mundo y dejarme ser parte de tus días, incluso de los más normales, no necesito nada extraordinario para ser feliz si te tengo cerca."
     ],
     foto: "",
     cancion: ""
   },
   {
     dia: 9,
-    titulo: "Un recuerdo que repetiría mil veces",
-    autor: "Siempre tuyo",
+    titulo: "Tu sonrisa que ilumina todo ❤️",
+    autor: "Te amo muchísimo, mi amor. ❤️",
     mensaje: [
-      "Si pudiera guardar un momento nuestro para revivirlo siempre, elegiría cualquiera de nuestras tardes sin prisa, riéndonos de cualquier ocurrencia.",
-      "Contigo hasta el plan más sencillo se vuelve mi recuerdo favorito del año."
+      "Holaaaa mi niña hermosa, buenos días, tardes o noches, según a qué hora abras esta cartita. Hoy solo quería pasar por aquí a recordarte lo mucho que me gustas y lo feliz que me hace tenerte en mi vida.",
+      "Desde que empecé a planear este calendario para tu cumple, me quedo pensando en cómo el tiempo pasa volando cuando estoy contigo.",
+      "Me encanta todo de ti: tu sonrisa, tu mirada, esa forma tan tuya de ser tan dulce cuando quieres y también tus momentos de renegoncita que, aunque a veces me hagan reír, me encantan porque eres tú al cien por ciento.",
+      "A veces me quedo mirándote y pienso en la suerte tan grande que tuve de coincidir contigo, eres una chica increíble, de esas que te alegran el día con un simple mensaje o con una llamada antes de dormir. Espero que hoy te acuerdes de sonreír mucho, porque tienes una sonrisa que de verdad ilumina todo."
     ],
     foto: "",
     cancion: ""
   },
   {
     dia: 10,
-    titulo: "Diez días recordándote cuánto vales",
-    autor: "Te adoro",
+    titulo: "Gracias por tu paciencia y tu forma de quererme ❤️",
+    autor: "Te amo con todo de mí, mi niña. ❤️",
     mensaje: [
-      "Te amo por tu nobleza, por tu ternura, por tu inteligencia, por tu risa contagiosa y por lo bonito que cuidas a quienes amas.",
-      "Pero sobre todo te amo porque a tu lado aprendí lo que es querer en paz y de verdad."
+      "Amoooooorrr, hoy te escribo algo un poquito más desde el fondo de lo que siento. Ya es la décima carta de este calendario y, aunque sigo pensando que escribir no es mi mayor talento, cada palabra que pongo aquí es totalmente sincera.",
+      "Quiero agradecerte por la paciencia que me tienes (sí amor, me tienes paciencia aunque dices no tener jaja y muchas gracias por eso amor), por tu forma tan bonita de quererme y por hacerme sentir tan especial. A veces siento que no me alcanza la vida para devolverte toda la tranquilidad y el cariño que me das, como te dije antes, no soy perfecto y sigo aprendiendo todos los días a ser un mejor novio para ti, pero lo que sí te puedo asegurar es que mis ganas de cuidarte y de hacerte feliz son lo más real que tengo.",
+      "Me encanta lo que estamos construyendo, paso a paso, sin apuros, disfrutando cada etapa, saber que cuento contigo y que tú cuentas conmigo es de las cosas que más valoro en este mundo.",
+      "Gracias por existir y por dejarme quererte tanto."
     ],
     foto: "",
     cancion: ""
   },
   {
     dia: 11,
-    titulo: "Por si hoy necesitas un respiro",
-    autor: "Siempre en tu equipo",
+    titulo: "Eres mi persona favorita, hoy y siempre 💓",
+    autor: "Te amo muchísimo, mi amor. 💓",
     mensaje: [
-      "Si en algún momento del día te sientes cansada o con mil cosas en la cabeza, amor, acuérdate de estas líneas.",
-      "No tienes que poder con todo sola. Respira bonito, ve paso a paso y recuerda que aquí estoy para sostener tu mano siempre."
+      "Mi amoooooorrrr, hola de nuevo, ya casi vamos por la mitad del calendario y yo sigo aquí escribiéndote como si fuera el primer día, hoy solo quería recordarte algo muy sencillo pero que nunca quiero que se te olvide: lo valiosa e importante que eres para mí.",
+      "Me encanta cómo nuestra relación se ha ido formando de momentos reales: nuestras llamadas antes de dormir, los ratos que compartimos en tu casa, las risas, las veces que nos ponemos serios para hablar de nosotros y hasta los días en los que estamos ocupados pero igual nos hacemos un espacio, todo eso por pequeño que parezca, para mí vale oro.",
+      "Deseo de corazón que en tu vida nunca te falte calma, alegría y motivos para sentirte orgullosa de ti misma y mientras tú me lo permitas, yo quiero seguir estando ahí a tu lado, acompañándote en tus metas, celebrando tus logros y abrazándote cuando el día se ponga pesado.",
+      "Eres mi persona favorita, hoy y siempre."
     ],
     foto: "",
     cancion: ""
